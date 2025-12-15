@@ -1,0 +1,16 @@
+Usuario:1234 Contraseña:1234
+
+Tópicos:
+estado/Cargando_Agua
+estado/Calentando_Agua
+estado/Temperatura_Ok
+estado/Boya_Activada
+estado/Valvula_Abierta
+estado/Manual_Activada
+estado/Tanque_Lleno
+estado/Inicio_Ciclo
+estado/Fin_Ciclo
+pvTemperatura
+spTemperatura
+
+Link:https://cloud-intl.emqx.com/console/deployments/w768305d/overview
